@@ -1,7 +1,7 @@
 # fire
 
-> **Key:** `2fbfba652c4aec5c4e972b3e1b434d13a99b05aa74b3fe420425ba63d13ab394`
-> **Nonce:** `69540053373e0ebeab14d766`
-> **Last updated:** `2026-12-12 06:51:18 UTC`
+> **Key:** `9c35c33f011cec73e429f988362b9804791d4407bb373f86437fbaf5345fc106`
+> **Nonce:** `62339f0cbb0a146059c48e11`
+> **Last updated:** `2026-12-12 22:46:09 UTC`
 
 all credits to [Switch3301](https://github.com/Switch3301/) for the xal key fetcher/extractor and token generator.
